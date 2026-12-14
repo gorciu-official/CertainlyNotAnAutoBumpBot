@@ -1,6 +1,6 @@
 # guys I am professional I use containers
 
-FROM denoland/deno:latest
+FROM docker.io/denoland/deno:latest
 
 WORKDIR /app
 
